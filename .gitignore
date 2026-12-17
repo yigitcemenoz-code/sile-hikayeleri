@@ -1,0 +1,14 @@
+node_modules
+dist
+surumler
+*.log
+.vite
+test-ciktilari
+# referans görüntüleri (çoğu Google Haritalar ekran görüntüsü): yalnızca bakmak için; depoya, yapıya, public'e girmez
+fotograflar/*
+!fotograflar/OKU.txt
+# referans ile oyun görüntüsünü yan yana koyan karşılaştırmalar (içlerinde referans görüntüsü var)
+referans/karsilastirma/
+# yayın paketi (derleme, kaynak zip, kapak): her seferinde dosyalardan yeniden üretilir
+yayin/
+.playwright-mcp/
